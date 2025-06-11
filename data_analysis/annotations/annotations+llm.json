@@ -1,0 +1,4653 @@
+{
+  "2024.findings-eacl.152": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.naacl-short.71": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment",
+      "Theory"
+    ]
+  },
+  "2024.findings-eacl.136": {
+    "rater_62471": [
+      "Surveys"
+    ],
+    "author": [
+      "Surveys"
+    ],
+    "llm_base": [
+      "Surveys"
+    ],
+    "llm_dice": [
+      "Surveys"
+    ]
+  },
+  "2024.findings-eacl.49": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.eacl-short.26": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.eacl-short.30": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.eacl-long.155": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-eacl.113": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.eacl-long.110": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.eacl-long.98": {
+    "rater_62953": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.512": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.eacl-short.14": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.naacl-short.1": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "Position papers"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.eacl-long.64": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-eacl.23": {
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.172": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.findings-eacl.104": {
+    "rater_62471": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.930": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.naacl-long.398": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.283": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.naacl-long.290": {
+    "rater_62953": [
+      "Model analysis and interpretability"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "Position papers"
+    ]
+  },
+  "2024.findings-naacl.213": {
+    "rater_62471": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data analysis"
+    ],
+    "author": [
+      "Data analysis",
+      "Reproduction study"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "Theory"
+    ],
+    "llm_dice": [
+      "Data analysis"
+    ]
+  },
+  "2024.naacl-short.70": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "Data resources"
+    ]
+  },
+  "2024.acl-long.224": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.naacl-long.113": {
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_70661": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-naacl.152": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.naacl-long.264": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.naacl-long.303": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.196": {
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.naacl-long.314": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.naacl-long.171": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Surveys"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.63": {
+    "rater_70661": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.146": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.naacl-long.81": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis"
+    ]
+  },
+  "2024.naacl-long.283": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-naacl.57": {
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.222": {
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.147": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.naacl-long.399": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.95": {
+    "rater_62953": [
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "author": [
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.22": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.naacl-long.301": {
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.naacl-short.39": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.87": {
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-naacl.176": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.438": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.212": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.251": {
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "Reproduction study"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.naacl-long.85": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.naacl-short.40": {
+    "rater_62953": [
+      "Data analysis"
+    ],
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.203": {
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.12": {
+    "rater_62953": [
+      "Model analysis and interpretability"
+    ],
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-short.5": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-naacl.47": {
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Theory"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment",
+      "Theory"
+    ]
+  },
+  "2024.findings-acl.113": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.findings-acl.405": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment",
+      "Theory"
+    ]
+  },
+  "2024.findings-acl.622": {
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.577": {
+    "rater_62953": [
+      "Model analysis and interpretability"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.364": {
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.45": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.207": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.704": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.959": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.363": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.216": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.387": {
+    "rater_70661": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.678": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models",
+      "Theory"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "Theory"
+    ],
+    "author": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models",
+      "Theory"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ]
+  },
+  "2024.findings-acl.633": {
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.78": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.findings-acl.937": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.844": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.810": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.651": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.480": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.acl-long.609": {
+    "rater_78138": [
+      "Publicly available software and/or pre-trained models",
+      "Position papers"
+    ],
+    "rater_70661": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.acl-long.760": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models",
+      "Position papers"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Position papers"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis"
+    ]
+  },
+  "2024.acl-long.700": {
+    "rater_70661": [
+      "Model analysis and interpretability"
+    ],
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.96": {
+    "rater_70661": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.192": {
+    "rater_62471": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches to low-resource settings"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.109": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.766": {
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.1267": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Model analysis and interpretability",
+      "Position papers"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.537": {
+    "rater_62471": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.8": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.271": {
+    "rater_62471": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.774": {
+    "rater_78138": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.85": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Position papers"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.618": {
+    "rater_78138": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2025.naacl-long.206": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "Data analysis"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.acl-long.419": {
+    "rater_78138": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.755": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.49": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Position papers"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.732": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Reproduction study"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.55": {
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.629": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.115": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.851": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.841": {
+    "rater_70661": [
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.295": {
+    "rater_70661": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.649": {
+    "rater_62471": [
+      "Surveys"
+    ],
+    "author": [
+      "Surveys"
+    ],
+    "llm_base": [
+      "Surveys"
+    ],
+    "llm_dice": [
+      "Surveys"
+    ]
+  },
+  "2024.acl-short.11": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.findings-acl.264": {
+    "rater_70661": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency",
+      "Theory"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.582": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.500": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2025.naacl-long.496": {
+    "rater_62471": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.acl-short.22": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.505": {
+    "rater_78138": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.247": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "Data analysis"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.acl-long.197": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.744": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Publicly available software and/or pre-trained models",
+      "Position papers"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.870": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models",
+      "Position papers"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.615": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.769": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.783": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.481": {
+    "rater_78138": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.456": {
+    "rater_62471": [
+      "Surveys"
+    ],
+    "rater_78138": [
+      "Publicly available software and/or pre-trained models",
+      "Surveys"
+    ],
+    "author": [
+      "Surveys"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Surveys"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "Surveys"
+    ]
+  },
+  "2024.emnlp-main.595": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.627": {
+    "rater_70661": [
+      "Approaches low compute settings-efficiency",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.233": {
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.725": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.529": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.findings-acl.888": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.771": {
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.315": {
+    "rater_62953": [
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.502": {
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.792": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.272": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "Publicly available software and/or pre-trained models",
+      "Position papers"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources"
+    ]
+  },
+  "2024.acl-long.153": {
+    "rater_62471": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.acl-long.463": {
+    "rater_78138": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.237": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.460": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.acl-short.57": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models",
+      "Position papers"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.904": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2025.findings-naacl.17": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.acl-long.442": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.893": {
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-acl.70": {
+    "rater_78138": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-acl.119": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ]
+  },
+  "2024.acl-long.128": {
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.840": {
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches low compute settings-efficiency",
+      "Position papers"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ]
+  },
+  "2025.findings-naacl.6": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2025.coling-main.716": {
+    "rater_62953": [
+      "Data resources"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.emnlp-main.933": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.1210": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models",
+      "Reproduction study"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models",
+      "Theory"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models",
+      "Theory"
+    ]
+  },
+  "2024.emnlp-main.1031": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.197": {
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Data analysis",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.220": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.709": {
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment",
+      "Position papers"
+    ],
+    "author": [
+      "NLP engineering experiment",
+      "Reproduction study"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.984": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Reproduction study"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.322": {
+    "rater_78138": [
+      "Data resources",
+      "Data analysis"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.emnlp-main.826": {
+    "rater_70661": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.530": {
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Publicly available software and/or pre-trained models",
+      "Surveys"
+    ],
+    "author": [
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.574": {
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.478": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "Theory"
+    ],
+    "rater_78138": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.141": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Model analysis and interpretability"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.emnlp-main.1213": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models",
+      "Reproduction study"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis"
+    ]
+  },
+  "2024.emnlp-main.1010": {
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.1162": {
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.568": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Position papers"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "Theory"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "Theory"
+    ]
+  },
+  "2024.emnlp-main.535": {
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability"
+    ],
+    "rater_78138": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.597": {
+    "rater_62953": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.591": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.251": {
+    "rater_78138": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Data resources"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.272": {
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.findings-emnlp.853": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.73": {
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2025.coling-main.514": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.1237": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models",
+      "Position papers"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.563": {
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.1216": {
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.findings-emnlp.58": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.404": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Theory"
+    ]
+  },
+  "2024.emnlp-main.46": {
+    "rater_70661": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Approaches low compute settings-efficiency"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2025.findings-naacl.343": {
+    "rater_62953": [
+      "Surveys"
+    ],
+    "author": [
+      "Surveys"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Surveys"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Surveys"
+    ]
+  },
+  "2025.coling-main.317": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.emnlp-main.596": {
+    "rater_62471": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Surveys"
+    ],
+    "author": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment",
+      "Surveys"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "Surveys"
+    ]
+  },
+  "2024.findings-emnlp.836": {
+    "rater_62471": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "rater_70661": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.emnlp-main.181": {
+    "rater_62471": [
+      "Data analysis",
+      "Surveys"
+    ],
+    "author": [
+      "Data analysis",
+      "Surveys"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Position papers",
+      "Surveys"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Surveys"
+    ]
+  },
+  "2024.emnlp-main.508": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "Position papers"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.findings-emnlp.514": {
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis and interpretability",
+      "Theory"
+    ],
+    "rater_62471": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models",
+      "Theory"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.302": {
+    "rater_70661": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62953": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.420": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability"
+    ]
+  },
+  "2025.naacl-long.23": {
+    "rater_62953": [
+      "Data resources",
+      "Model analysis and interpretability"
+    ],
+    "rater_78138": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.1177": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2025.findings-naacl.30": {
+    "rater_62953": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2025.findings-naacl.125": {
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.876": {
+    "rater_62953": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_70661": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.181": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.emnlp-main.949": {
+    "rater_62953": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.405": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Model analysis & interpretability"
+    ]
+  },
+  "2024.emnlp-main.387": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_70661": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.649": {
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.625": {
+    "rater_62953": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources"
+    ]
+  },
+  "2024.findings-emnlp.762": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.90": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.731": {
+    "rater_62953": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.462": {
+    "rater_62471": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches low compute settings-efficiency",
+      "Model analysis and interpretability"
+    ],
+    "author": [
+      "Model analysis and interpretability"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.483": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.318": {
+    "rater_62471": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Position papers"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ]
+  },
+  "2025.coling-main.46": {
+    "rater_70661": [
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "Approaches to low-resource settings",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.findings-emnlp.355": {
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Model analysis & interpretability",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.881": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_78138": [
+      "NLP engineering experiment",
+      "Position papers"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "Model analysis & interpretability",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  },
+  "2024.findings-emnlp.544": {
+    "rater_62953": [
+      "Data resources"
+    ],
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2024.emnlp-main.389": {
+    "rater_62471": [
+      "NLP engineering experiment"
+    ],
+    "rater_62953": [
+      "Model analysis and interpretability",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_base": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Theory"
+    ],
+    "llm_dice": [
+      "Approaches low compute settings-efficiency",
+      "NLP engineering experiment",
+      "Theory"
+    ]
+  },
+  "2025.naacl-long.518": {
+    "rater_62471": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "rater_70661": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "Approaches to low-resource settings"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "Data analysis",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ]
+  },
+  "2025.coling-main.735": {
+    "rater_78138": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "author": [
+      "Data resources",
+      "Data analysis",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_base": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ],
+    "llm_dice": [
+      "Data analysis",
+      "Data resources",
+      "NLP engineering experiment",
+      "Publicly available software and/or pre-trained models"
+    ]
+  },
+  "2025.naacl-long.3": {
+    "rater_70661": [
+      "NLP engineering experiment"
+    ],
+    "author": [
+      "NLP engineering experiment"
+    ],
+    "llm_base": [
+      "Approaches to low-resource settings",
+      "NLP engineering experiment"
+    ],
+    "llm_dice": [
+      "NLP engineering experiment"
+    ]
+  }
+}

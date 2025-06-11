@@ -1,0 +1,11 @@
+gpt-4.1-2025-04-14_(0-shot):
+  model: gpt-4.1-2025-04-14
+  k_shots: 0
+
+gpt-4.1-2025-04-14_(1-shot):
+  model: gpt-4.1-2025-04-14
+  k_shots: 1
+
+gpt-4.1-2025-04-14_(3-shots):
+  model: gpt-4.1-2025-04-14
+  k_shots: 3

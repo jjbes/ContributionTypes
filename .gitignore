@@ -1,0 +1,14 @@
+.DS_Store
+.ipynb_checkpoints
+__pycache__
+
+arr_contributions
+arr_contributions_annotated
+
+data_processing/artifacts/mmds
+data_processing/artifacts/pdfs
+data_processing/anthology+abstracts.bib
+data_processing/label_studio_export.json
+
+experiments/checkpoints
+experiments/models

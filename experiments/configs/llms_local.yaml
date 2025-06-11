@@ -1,0 +1,35 @@
+Mistral-7B-Instruct-v0.3_(0-shot):
+  model_name: Mistral-7B-Instruct-v0.3
+  model_folder: /home/partage/
+  batch_size: 8
+  k_shots: 0
+
+Mistral-7B-Instruct-v0.3_(1-shot):
+  model_name: Mistral-7B-Instruct-v0.3
+  model_folder: /home/partage/
+  batch_size: 8
+  k_shots: 1
+
+Mistral-7B-Instruct-v0.3_(3-shots):
+  model_name: Mistral-7B-Instruct-v0.3
+  model_folder: /home/partage/
+  batch_size: 8
+  k_shots: 3
+
+Llama-3.2-3B-Instruct_(0-shot):
+  model_name: Llama-3.2-3B-Instruct
+  model_folder: /home/partage/
+  batch_size: 8
+  k_shots: 0
+
+Llama-3.2-3B-Instruct_(1-shot):
+  model_name: Llama-3.2-3B-Instruct
+  model_folder: /home/partage/
+  batch_size: 8
+  k_shots: 1
+
+Llama-3.2-3B-Instruct_(3-shots):
+  model_name: Llama-3.2-3B-Instruct
+  model_folder: /home/partage/
+  batch_size: 8
+  k_shots: 3

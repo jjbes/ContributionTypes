@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Approaches to low-resource settings",
+    "description": "Papers investigating scenarios where labeled data, computational resources, or linguistic tools are limited.",
+    "implementation": "These works typically employ techniques such as transfer learning, unsupervised or semi-supervised learning, or data augmentation to address these limitations.",
+    "clarification": "Submissions focusing on well-resourced settings or small improvements that don’t address major resource limitations are excluded.",
+    "examples": [
+      "Given constraints on computing resources in our deployment environment, we fine-tuned a distilled model to perform efficient and accurate intent classification.",
+      "We propose an adversarial representation alignment model to mitigate performance degradation in low-resource parsing by selectively transferring relevant knowledge from high-resource languages.",
+      "To address limited annotation budgets, we trained a weakly supervised classifier using automatically generated noisy labels based on keyword heuristics."
+    ]
+  },
+  {
+    "name": "Approaches low compute settings-efficiency",
+    "description": "Papers focusing on computational efficiency in NLP environments.",
+    "implementation": "These works typically employ techniques such as reduced memory usage, optimized training or inference time, or ways to reduce energy consumption, making models more accessible or deployable in low-compute environments.",
+    "clarification": "Submissions focusing on minor efficiency gains in high-resource contexts or lacking practical impact on accessibility are excluded.",
+    "examples": [
+      "To enable deployment on mobile devices, we reduced model size by pruning and quantization, significantly lowering memory usage without sacrificing accuracy.",
+      "We improve WER on long-form ASR and achieve up to 20× faster inference through batched parallel decoding.",
+      "We propose an optimized training schedule that cuts down GPU hours by 40%, making large-scale NLP model training more feasible for smaller labs."
+    ]
+  },
+  {
+    "name": "Data resources",
+    "description": "Papers providing new language-related resources such as datasets, annotated corpora, annotation standards or evaluation benchmarks.",
+    "implementation": "These works typically provide detailed documentation of the resource creation process, including methodology and quality assurance.",
+    "clarification": "Submissions lacking substantial novelty in resource creation or failing to share them publicly are excluded.",
+    "examples": [
+      "We present a corpus of historical legal texts annotated for named entities and syntactic structures, along with an open-access tool for browsing and querying the data.",
+      "This work introduces a benchmark, including a standardized evaluation protocol and carefully curated test sets.",
+      "We propose a taxonomy and release a dataset of ~2,000 annotated NLP paper abstracts, capturing and categorizing their scientific contributions."
+    ]
+  },
+  {
+    "name": "Data analysis",
+    "description": "Papers conducting detailled analysis of data resources.",
+    "implementation": "These works generally focus on annotation quality, bias, linguistic patterns, or how models interact with data.",
+    "clarification": "Submissions should present novel insights that contribute to better data practices or enhanced model design.",
+    "examples": [
+      "This work propose a comprehensive analysis of gender bias in a widely used sentiment analysis dataset, revealing systematic annotation inconsistencies that affect model predictions.",
+      "We analyze the existing data resources and identify areas for improvement in future iterations.",
+      "Model performances across subsets of a dependency parsing corpus show that annotation errors disproportionately impact low-frequency syntactic constructions."
+    ]
+  },
+  {
+    "name": "Model analysis & interpretability",
+    "description": "Papers investigating the internal mechanisms or external behavior of NLP models.",
+    "implementation": "These works typically employ techniques such as ablation studies, model probing, or interpretability visualization to make model decisions more transparent and understandable.",
+    "clarification": "Submissions should provide novel insights that deepen our understanding of model behavior rather than merely measuring performances.",
+    "examples": [
+      "We probe the model representations across syntactic constructions and show that errors on low-frequency patterns stem from weak internal encoding, rather than data scarcity alone.",
+      "Our analysis identifies the amount of targeted privacy data and the extent of edited privacy neurons as the two key factors contributing to this model behaviour.",
+      "We visualize attention patterns across multiple layers to understand how models resolve coreference, uncovering systematic biases in entity tracking."
+    ]
+  },
+  {
+    "name": "NLP engineering experiment",
+    "description": "Papers describing the design, implementation, or deployment of NLP systems.",
+    "implementation": "These works generally propose new models, enhancements over state-of-the-art methods, or solutions to engineering challenges in NLP systems.",
+    "clarification": "Submissions should demonstrate clear technical contributions and real-world applicability.",
+    "examples": [
+      "To address these challenges, we propose a novel fine-tuning method that employs sentence concatenation with augmented random facts to regularize generation.",
+      "Our model achieve state-of-the-art performance in machine translation by introducing efficient attention mechanisms, resulting in faster inference with comparable accuracy.",
+      "We deploy an end-to-end NLP pipeline for document classification, addressing engineering challenges related to scalability and latency."
+    ]
+  },
+  {
+    "name": "Publicly available software and/or pre-trained models",
+    "description": "Papers providing pretrained models or NLP-related softwares, APIs, or libraries intended for broad community use.",
+    "implementation": "These works typically provide public code repositories or access to models.",
+    "clarification": "Submissions should demonstrate significant utility or innovation and ensure open availability to the community.",
+    "examples": [
+      "We release a pretrained multilingual language model optimized for low-resource languages, along with a public API for easy integration in downstream applications.",
+      "We provide a comprehensive toolkit for named entity recognition, featuring pretrained models and customizable annotation interfaces, all available via a public repository.",
+      "We will publicly release our code and pre-trained models on the following URL."
+    ]
+  },
+  {
+    "name": "Position papers",
+    "description": "Papers presenting a strong perspective or argument on existing research.",
+    "implementation": "These works challenge existing norms, give a new set of ground rule, or offer visions for the future of the field.",
+    "clarification": "Submissions should provide well-founded arguments and contribute meaningfully beyond opinion or commentary.",
+    "examples": [
+      "We argue for a paradigm shift in NLP research, advocating for more human-centered evaluation methods that prioritize interpretability and fairness.",
+      "Recent debates about whether large language models understand text often stem from differing definitions of understanding and views on consciousness, illustrated here by a thought experiment with a high-performing but seemingly non-conscious chatbot.",
+      "We challenge the assumption that larger models inherently lead to better understanding, proposing alternative evaluation metrics that better capture semantic comprehension."
+    ]
+  },
+  {
+    "name": "Reproduction study",
+    "description": "Papers analyzing, replicating and validating prior work.",
+    "implementation": "These works often provide new insights, clarify ambiguities, or expose inconsistencies into existing works, allowing to improve confidence in research findings.",
+    "clarification": "Submissions should offer substantial contributions beyond mere repetition or summary of previous results.",
+    "examples": [
+      "We replicate the experiments from the original paper to verify the reported results and assess their robustness across different datasets.",
+      "By reanalyzing a landmark sentiment analysis study, we identify ambiguous evaluation metrics and propose clearer standards for future work.",
+      "Our validation of recent models reveals inconsistencies in reported results."
+    ]
+  },
+  {
+    "name": "Surveys",
+    "description": "Papers synthesizing and structuring existing literature on a specific topic.",
+    "implementation": "These works are generally indicated as such and outline methods, categorize trends, highlight gaps, and suggest future directions, serving as a roadmap for researchers.",
+    "clarification": "Submissions should extends well beyond the typical related work section of a research paper.",
+    "examples": [
+      "This survey provides a comprehensive overview of recent advances in transformer-based architectures for natural language processing.",
+      "In this article, we present a state-of-the-art of the main text generation approaches, including evaluation data, methods, and metrics.",
+      "We provide a comprehensive roadmap for explainable NLP, reviewing current techniques, evaluating their applicability, and proposing a unified framework for future research."
+    ]
+  },
+  {
+    "name": "Theory",
+    "description": "Papers contributing to the formal or mathematical foundations of NLP.",
+    "implementation": "These works may include new algorithms, formal grammar models, or computational theories.",
+    "clarification": "Submissions should emphasize rigorous theoretical development rather than empirical evaluation.",
+    "examples": [
+      "This paper presents a new algorithm with proven computational guarantees for efficient parsing in natural language processing.",
+      "We combine theoretical proofs and experimental results to establish a foundation for improving Chain-of-Thought distillation within a multitask learning framework, guided by information-theoretic principles.",
+      "We propose a novel formal grammar model that rigorously characterizes syntactic structures without relying on annotated datasets."
+    ]
+  }
+]

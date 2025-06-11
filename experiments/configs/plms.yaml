@@ -1,0 +1,15 @@
+bert-base-uncased:
+  model: google-bert/bert-base-uncased
+  batch_size: 16
+
+roberta-base:
+  model: FacebookAI/roberta-base
+  batch_size: 16
+
+scibert_scivocab_uncased:
+  model: allenai/scibert_scivocab_uncased
+  batch_size: 16
+
+specter2_base:
+  model: allenai/specter2_base
+  batch_size: 16

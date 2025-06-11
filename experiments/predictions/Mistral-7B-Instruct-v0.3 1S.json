@@ -1,0 +1,4732 @@
+{
+  "base_typology": {
+    "seed_0": [
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Reproduction study"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Position papers",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Reproduction study",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Reproduction study"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Reproduction study",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Publicly available software and/or pre-trained models",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Reproduction study",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ]
+    ]
+  },
+  "D_typology": {
+    "seed_0": [
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Reproduction study",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Reproduction study",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ]
+    ]
+  },
+  "DI_typology": {
+    "seed_0": [
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Position papers",
+        "Reproduction study",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models",
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ]
+    ]
+  },
+  "DIC_typology": {
+    "seed_0": [
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data analysis"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment"
+      ]
+    ]
+  },
+  "DICE_typology": {
+    "seed_0": [
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Position papers",
+        "Reproduction study",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Surveys",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Theory"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Reproduction study",
+        "Theory"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Reproduction study"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Position papers",
+        "Surveys"
+      ],
+      [
+        "Data resources",
+        "Theory"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "Position papers",
+        "Reproduction study"
+      ],
+      [
+        "Data analysis",
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Data analysis",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "Position papers"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment",
+        "Position papers"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "NLP engineering experiment"
+      ]
+    ]
+  }
+}
