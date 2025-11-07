@@ -1,9 +1,10 @@
 import argparse
 from functools import partial
 
-from datasets import load_from_disk
-import numpy as np
+from datasets import load_dataset
 from sklearn.preprocessing import MultiLabelBinarizer
+import torch
+
 from transformers import (
     AutoModelForSequenceClassification,
     AutoTokenizer,
@@ -25,7 +26,7 @@ def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", type=str, required=True)
     parser.add_argument("--file_name", type=str, required=True)
-    parser.add_argument("--dataset", type=str, required=True)
+    parser.add_argument("--dataset", type=str, default="taln-ls2n/ARRContributions")
     parser.add_argument("--batch_size", type=int, default=1)
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
@@ -36,9 +37,10 @@ def parse_args():
 def predict(trainer, test_dataset, mlb):
     predictions_output = trainer.predict(test_dataset)
     logits = predictions_output.predictions
-    logits = (logits - np.min(logits)) / (np.max(logits) - np.min(logits))
-    preds = (logits > 0.5).astype(int)
+    probs = torch.sigmoid(torch.tensor(logits))
+    preds = (probs > 0.5).int()
     preds = mlb.inverse_transform(preds)
+
     return preds
 
 
@@ -90,7 +92,7 @@ def train_and_predict_model_seed(dataset, model, file_name, batch_size=0, seed=0
     save_results(trainer.state.log_history, f"seed_{seed}", "base_typology", file_name=f"{file_name}.json", folder="plms_log_history")
 
 def main(args):
-    dataset = preprocess_dataset(load_from_disk(args.dataset))
+    dataset = preprocess_dataset(load_dataset(args.dataset))
     train_and_predict_model_seed(
         dataset, 
         args.model, 

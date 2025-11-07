@@ -19,7 +19,7 @@ for file_name, item in config_data.items():
     for seed in range(NB_SEEDS):
         cmd = [
             "python", "utils/predict_plms.py",
-            "--dataset", "../arr_contributions",
+            "--dataset", "taln-ls2n/ARRContributions",
             "--model", str(model),
             "--file_name", str(file_name),
             "--batch_size", str(batch_size),

@@ -4,7 +4,7 @@ import glob
 import json
 import os
 
-from datasets import load_from_disk
+from datasets import load_dataset
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -142,7 +142,7 @@ def main():
     format_preds.format("predictions_raw", "predictions")
 
     # Load dataset
-    dataset = load_from_disk(f"../arr_contributions_annotated")
+    dataset = load_dataset(f"taln-ls2n/ARRContributions")
     all_labels = [label for types in dataset['train']['contribution_types'] for label in types]
     typology = sorted(set(all_labels))
     

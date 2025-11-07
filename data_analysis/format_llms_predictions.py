@@ -1,12 +1,12 @@
 import json
 
-from datasets import load_from_disk
+from datasets import load_dataset
 
 if __name__ == "__main__":
     with open('annotations/annotations.json', 'r') as f:
         annotations = json.load(f)
 
-    arr_contributions = load_from_disk("../arr_contributions")
+    arr_contributions = load_dataset("taln-ls2n/ARRContributions")
     acl_ids = arr_contributions["test"]["acl_id"]
 
     with open('../experiments/predictions/gpt-4.1-2025-04-14_(0-shot).json', 'r') as f:

@@ -2,10 +2,8 @@
   "base_typology": {
     "seed_0": [
       [
-        "Data analysis",
         "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
       ],
       [
         "Model analysis & interpretability",
@@ -15,12 +13,9 @@
         "Surveys"
       ],
       [
-        "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
@@ -28,12 +23,10 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
         "Model analysis & interpretability"
@@ -42,20 +35,16 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
         "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
         "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
         "Data resources",
         "Model analysis & interpretability"
       ],
@@ -65,9 +54,7 @@
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "Data analysis",
@@ -76,21 +63,16 @@
       ],
       [
         "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
         "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
       ],
       [
-        "Data analysis",
-        "Data resources",
         "Model analysis & interpretability"
       ],
       [
@@ -103,14 +85,11 @@
         "Data resources"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "NLP engineering experiment"
@@ -123,12 +102,9 @@
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
+        "Data resources"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -145,13 +121,11 @@
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
         "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "NLP engineering experiment"
@@ -168,11 +142,9 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -185,19 +157,16 @@
       ],
       [
         "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -211,8 +180,7 @@
       ],
       [
         "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "Approaches low compute settings-efficiency",
@@ -220,12 +188,10 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
         "Approaches low compute settings-efficiency",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -240,8 +206,6 @@
       ],
       [
         "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -252,12 +216,9 @@
         "NLP engineering experiment"
       ],
       [
-        "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
-        "Data resources",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -272,32 +233,26 @@
         "NLP engineering experiment"
       ],
       [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
         "Data resources",
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
-        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
         "Model analysis & interpretability"
       ],
       [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
         "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Data resources"
       ],
       [
         "Model analysis & interpretability",
@@ -305,8 +260,7 @@
       ],
       [
         "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
       ],
       [
         "Approaches low compute settings-efficiency",
@@ -314,31 +268,23 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
         "Data analysis",
-        "Data resources",
+        "Data resources"
+      ],
+      [
         "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
+        "Data resources"
+      ],
+      [
         "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
+        "Data resources"
       ],
       [
         "Approaches to low-resource settings",
@@ -348,7 +294,6 @@
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -356,13 +301,10 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
+        "Data resources"
       ],
       [
         "Data resources",
@@ -374,7 +316,6 @@
         "Publicly available software and/or pre-trained models"
       ],
       [
-        "Approaches low compute settings-efficiency",
         "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
@@ -384,44 +325,39 @@
       ],
       [
         "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
         "Data resources",
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
         "Data resources",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
       ],
       [
         "Approaches low compute settings-efficiency",
@@ -432,7 +368,6 @@
         "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
         "Data resources",
         "Model analysis & interpretability"
       ],
@@ -440,11 +375,9 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -453,7 +386,6 @@
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -474,18 +406,15 @@
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
         "NLP engineering experiment"
       ],
       [
-        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
         "NLP engineering experiment"
       ],
       [
@@ -493,7 +422,6 @@
       ],
       [
         "Approaches low compute settings-efficiency",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -501,7 +429,6 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -513,11 +440,9 @@
       ],
       [
         "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -526,12 +451,10 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
         "Data resources",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -541,20 +464,9 @@
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -563,17 +475,21 @@
       ],
       [
         "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
         "NLP engineering experiment"
       ],
       [
         "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "NLP engineering experiment"
@@ -584,8 +500,6 @@
       ],
       [
         "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -602,9 +516,7 @@
         "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "Model analysis & interpretability",
@@ -629,12 +541,29 @@
         "NLP engineering experiment"
       ],
       [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
       ],
       [
         "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
         "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
@@ -643,8 +572,7 @@
         "NLP engineering experiment"
       ],
       [
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
       ],
       [
         "Model analysis & interpretability"
@@ -655,30 +583,6 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -691,23 +595,17 @@
         "Data resources"
       ],
       [
-        "Data analysis",
-        "Data resources",
         "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
         "Data resources",
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
         "Data resources",
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -757,7 +655,6 @@
         "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
         "Model analysis & interpretability"
       ],
       [
@@ -778,668 +675,6 @@
         "Approaches low compute settings-efficiency",
         "Approaches to low-resource settings",
         "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ]
-    ],
-    "seed_1": [
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Surveys"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "Surveys"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
       ],
       [
         "Model analysis & interpretability",
@@ -1453,1055 +688,6 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Surveys"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ]
-    ],
-    "seed_2": [
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
         "NLP engineering experiment"
       ],
       [
@@ -2529,162 +715,7 @@
       ],
       [
         "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
         "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ]
-    ],
-    "seed_3": [
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Surveys"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
       ],
       [
         "NLP engineering experiment"
@@ -2697,689 +728,8 @@
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
         "Data resources",
         "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Surveys"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Surveys"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "Publicly available software and/or pre-trained models"
       ],
       [
         "NLP engineering experiment"
@@ -3397,141 +747,28 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
         "Data resources"
       ],
       [
         "NLP engineering experiment"
       ]
     ],
-    "seed_4": [
+    "seed_1": [
       [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
+        "Data resources"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
         "Surveys"
       ],
       [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
         "Approaches low compute settings-efficiency",
         "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Data resources"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
         "NLP engineering experiment"
       ],
       [
@@ -3540,50 +777,120 @@
         "NLP engineering experiment"
       ],
       [
-        "Data resources"
-      ],
-      [
-        "Data resources",
+        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
         "NLP engineering experiment"
-      ],
-      [
-        "Data resources"
       ],
       [
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
         "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
         "Data analysis",
         "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
         "Model analysis & interpretability"
       ],
       [
@@ -3591,7 +898,26 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
         "NLP engineering experiment"
       ],
       [
@@ -3609,7 +935,7 @@
       [
         "Data analysis",
         "Data resources",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
         "Approaches low compute settings-efficiency",
@@ -3625,8 +951,6 @@
         "NLP engineering experiment"
       ],
       [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
@@ -3635,24 +959,21 @@
         "Model analysis & interpretability"
       ],
       [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
         "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
         "NLP engineering experiment"
       ],
       [
         "Data resources",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
         "NLP engineering experiment"
@@ -3666,7 +987,6 @@
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
         "Data resources"
       ],
       [
@@ -3682,21 +1002,16 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
+        "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
         "Data resources"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment"
+        "Data resources"
       ],
       [
         "Approaches low compute settings-efficiency",
@@ -3704,7 +1019,6 @@
         "NLP engineering experiment"
       ],
       [
-        "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
@@ -3718,21 +1032,16 @@
         "Data analysis",
         "Data resources"
       ],
+      [],
       [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
         "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
         "Model analysis & interpretability"
       ],
       [
@@ -3740,23 +1049,17 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
+        "Model analysis & interpretability"
+      ],
+      [
         "NLP engineering experiment"
       ],
       [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
+        "Data resources"
       ],
       [
         "Data resources",
         "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
       ],
       [
         "Data resources",
@@ -3765,40 +1068,32 @@
       ],
       [
         "Approaches to low-resource settings",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
       ],
       [
-        "Data analysis",
         "Data resources",
         "Model analysis & interpretability"
       ],
       [
         "Data analysis",
+        "Data resources"
+      ],
+      [
         "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
         "Model analysis & interpretability"
       ],
       [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
+        "Data resources",
         "NLP engineering experiment"
       ],
       [
         "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
       ],
       [
         "Model analysis & interpretability",
@@ -3813,18 +1108,13 @@
         "NLP engineering experiment"
       ],
       [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "Data resources"
       ],
       [
         "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
+        "Approaches to low-resource settings"
       ],
-      [
-        "Model analysis & interpretability"
-      ],
+      [],
       [
         "Data resources",
         "Model analysis & interpretability"
@@ -3833,6 +1123,7 @@
         "NLP engineering experiment"
       ],
       [
+        "Data resources",
         "NLP engineering experiment"
       ],
       [
@@ -3853,9 +1144,7 @@
         "Publicly available software and/or pre-trained models"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
+        "Data resources"
       ],
       [
         "Model analysis & interpretability",
@@ -3865,7 +1154,6 @@
         "Model analysis & interpretability"
       ],
       [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -3873,27 +1161,23 @@
       ],
       [
         "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency"
       ],
       [
         "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment"
+        "Approaches low compute settings-efficiency"
       ],
       [
         "Model analysis & interpretability",
@@ -3919,16 +1203,12 @@
         "NLP engineering experiment"
       ],
       [
-        "Data resources",
-        "NLP engineering experiment"
+        "Data resources"
       ],
       [
         "NLP engineering experiment"
       ],
-      [
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
+      [],
       [
         "Model analysis & interpretability",
         "NLP engineering experiment"
@@ -3944,16 +1224,13 @@
       ],
       [
         "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data resources",
         "NLP engineering experiment"
       ],
       [
-        "Data resources",
         "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
       ],
       [
         "NLP engineering experiment"
@@ -3970,9 +1247,7 @@
         "NLP engineering experiment"
       ],
       [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
+        "Approaches low compute settings-efficiency"
       ],
       [
         "Data resources",
@@ -3981,11 +1256,87 @@
       ],
       [
         "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
         "NLP engineering experiment"
       ],
       [
         "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
       ],
       [
         "Data analysis",
@@ -3993,11 +1344,136 @@
         "Model analysis & interpretability"
       ],
       [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Surveys"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [],
+      [
         "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
+        "Data analysis",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
         "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
         "NLP engineering experiment"
       ],
       [
@@ -4009,8 +1485,323 @@
         "Approaches to low-resource settings"
       ],
       [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ]
+    ],
+    "seed_2": [
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
         "NLP engineering experiment",
         "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
       ],
       [
         "Approaches to low-resource settings",
@@ -4018,12 +1809,225 @@
       ],
       [
         "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
       ],
       [
         "Data resources",
         "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
       ],
       [
         "NLP engineering experiment"
@@ -4045,49 +2049,8 @@
         "NLP engineering experiment"
       ],
       [
-        "Approaches to low-resource settings",
+        "Model analysis & interpretability",
         "NLP engineering experiment"
-      ],
-      [
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Data resources",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
       ],
       [
         "NLP engineering experiment"
@@ -4101,6 +2064,17 @@
         "NLP engineering experiment"
       ],
       [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
         "Data analysis",
         "Data resources",
         "Model analysis & interpretability"
@@ -4110,11 +2084,41 @@
         "NLP engineering experiment"
       ],
       [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
         "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [],
+      [
+        "Model analysis & interpretability",
         "NLP engineering experiment"
       ],
       [
@@ -4122,32 +2126,9 @@
         "Surveys"
       ],
       [
-        "Data analysis",
-        "Data resources",
         "Model analysis & interpretability"
       ],
       [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Model analysis & interpretability",
-        "NLP engineering experiment"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Surveys"
-      ],
-      [
-        "Data analysis",
-        "Data resources",
-        "Model analysis & interpretability"
-      ],
-      [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
@@ -4161,8 +2142,6 @@
         "NLP engineering experiment"
       ],
       [
-        "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
@@ -4178,13 +2157,1436 @@
         "NLP engineering experiment"
       ],
       [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ]
+    ],
+    "seed_3": [
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Surveys"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
         "Approaches low compute settings-efficiency",
         "Approaches to low-resource settings",
         "NLP engineering experiment"
       ],
       [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
         "NLP engineering experiment",
         "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Surveys"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ]
+    ],
+    "seed_4": [
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Approaches low compute settings-efficiency"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment",
+        "Publicly available software and/or pre-trained models"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis",
+        "Data resources",
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "Approaches to low-resource settings"
+      ],
+      [],
+      [
+        "Data resources"
+      ],
+      [
+        "Data analysis"
+      ],
+      [
+        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Approaches to low-resource settings"
+      ],
+      [
+        "NLP engineering experiment"
       ],
       [
         "Model analysis & interpretability"
@@ -4194,8 +3596,33 @@
       ],
       [
         "Approaches to low-resource settings",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Data analysis",
+        "Data resources"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Approaches low compute settings-efficiency",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "Model analysis & interpretability"
+      ],
+      [
+        "NLP engineering experiment"
       ],
       [
         "Data analysis",
@@ -4219,39 +3646,30 @@
         "NLP engineering experiment"
       ],
       [
-        "Model analysis & interpretability",
+        "NLP engineering experiment"
+      ],
+      [
+        "Data resources",
+        "NLP engineering experiment"
+      ],
+      [
+        "NLP engineering experiment"
+      ],
+      [
         "NLP engineering experiment"
       ],
       [
         "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
-      ],
-      [
-        "Model analysis & interpretability",
         "NLP engineering experiment"
-      ],
-      [
-        "Approaches to low-resource settings",
-        "Data resources",
-        "NLP engineering experiment",
-        "Publicly available software and/or pre-trained models"
       ],
       [
         "Approaches low compute settings-efficiency",
-        "Approaches to low-resource settings",
-        "NLP engineering experiment"
+        "Approaches to low-resource settings"
       ],
       [
         "NLP engineering experiment"
       ],
       [
-        "Data analysis",
         "Data resources"
       ],
       [

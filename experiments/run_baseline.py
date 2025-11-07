@@ -12,7 +12,7 @@ commands = []
 for seed in range(NB_SEEDS):
     cmd = [
         "python", "utils/predict_baseline.py",
-        "--dataset", "../arr_contributions",
+        "--dataset", "taln-ls2n/ARRContributions",
         "--seed", str(seed),
     ]
     commands.append(cmd)

@@ -2,7 +2,7 @@ from collections import defaultdict
 import itertools
 import os
 
-from datasets import load_from_disk
+from datasets import load_dataset
 from matplotlib.colors import LinearSegmentedColormap
 import matplotlib.pyplot as plt
 import numpy as np
@@ -67,7 +67,7 @@ def save_matrix(matrix, file_name="", path="outputs/", method="", cmap="Blues", 
 
 
 if __name__ == "__main__":
-    arr_contributions = load_from_disk("../arr_contributions")
+    arr_contributions = load_dataset("taln-ls2n/ARRContributions")
 
     contributions_types = arr_contributions["train"]['contribution_types']
     contributions_types_flat = list(itertools.chain.from_iterable(contributions_types))

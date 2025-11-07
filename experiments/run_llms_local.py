@@ -21,7 +21,7 @@ for file_name, item in config_data.items():
     for seed in range(NB_SEEDS):
         cmd = [
             "python", "utils/predict_llms.py",
-            "--dataset", "../arr_contributions",
+            "--dataset", "taln-ls2n/ARRContributions",
             "--instructions", "templates/instructions.md",
             "--typology", "templates/typology.json",
             "--model_name", str(model_name),

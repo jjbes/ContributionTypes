@@ -1,7 +1,7 @@
 import argparse
 import random
 
-from datasets import load_from_disk
+from datasets import load_dataset
 import nltk
 from nltk.corpus import stopwords
 from nltk.tokenize import RegexpTokenizer
@@ -22,7 +22,7 @@ stemmer = SnowballStemmer("english")
 
 def parse_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dataset", type=str, default="../arr_contributions")
+    parser.add_argument("--dataset", type=str, default="taln-ls2n/ARRContributions")
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
     return args 
@@ -83,7 +83,7 @@ def predict_random(dataset, seed=0):
 
 def main(args):
     # Load and preprocess the dataset
-    dataset = preprocess_dataset(load_from_disk(args.dataset))
+    dataset = preprocess_dataset(load_dataset(args.dataset))
     predict_tfidf(dataset, seed=args.seed)
     predict_random(dataset, seed=args.seed)
 

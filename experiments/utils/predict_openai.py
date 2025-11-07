@@ -3,7 +3,7 @@ import json
 import os
 import time
 
-from datasets import load_from_disk
+from datasets import load_dataset
 from tqdm import tqdm
 from openai import OpenAI
 
@@ -16,7 +16,7 @@ from common import (
 
 def parse_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dataset", type=str, required=True)
+    parser.add_argument("--dataset", type=str, default="taln-ls2n/ARRContributions")
     parser.add_argument("--instructions", type=str, required=True)
     parser.add_argument("--typology", type=str, required=True)
     parser.add_argument("--model", type=str, required=True)
@@ -105,7 +105,7 @@ def main(args):
     with open(args.typology, "r", encoding="utf-8") as f:
         typology = json.load(f)
 
-    dataset = preprocess_dataset(load_from_disk(args.dataset))
+    dataset = preprocess_dataset(load_dataset(args.dataset))
 
     run_model_seed(dataset, args.model, args.file_name, instructions, typology, seed=args.seed, k_shots=args.k_shots)
 

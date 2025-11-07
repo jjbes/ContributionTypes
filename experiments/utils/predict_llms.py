@@ -4,7 +4,7 @@ import os
 
 import torch
 from torch.utils.data import DataLoader
-from datasets import load_from_disk
+from datasets import load_dataset
 from tqdm import tqdm
 from transformers import (
     AutoModelForCausalLM,
@@ -21,7 +21,7 @@ from common import (
 
 def parse_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dataset", type=str, required=True)
+    parser.add_argument("--dataset", type=str, default="taln-ls2n/ARRContributions")
     parser.add_argument("--instructions", type=str, required=True)
     parser.add_argument("--typology", type=str, required=True)
     parser.add_argument("--model_name", type=str, required=True) 
@@ -134,7 +134,7 @@ def run_model_inference(dataset, instructions, typology, model_name, model_folde
 
 
 def main(args):
-    dataset = preprocess_dataset(load_from_disk(args.dataset))
+    dataset = preprocess_dataset(load_dataset(args.dataset))
 
     with open(args.instructions, "r", encoding="utf-8") as f:
         instructions = f.read()

@@ -1,6 +1,6 @@
 import glob 
 
-from datasets import load_from_disk
+from datasets import load_dataset
 
 from utils.common import load_json_file, save_results
 
@@ -16,7 +16,7 @@ def format_prediction(prediction, typology):
     return [label for label in typology if label.lower() in prediction.lower()]
 
 def format(input_folder, output_folder):
-    dataset = load_from_disk(f"../arr_contributions")
+    dataset = load_dataset(f"taln-ls2n/ARRContributions")
     typology = load_typology(dataset)
 
     for file in glob.glob(f"{input_folder}/*.json"):

@@ -1,7 +1,7 @@
 import itertools
 from collections import Counter
 
-from datasets import load_from_disk
+from datasets import load_dataset
 import matplotlib.pyplot as plt
 import numpy as np
 import seaborn as sns
@@ -106,7 +106,7 @@ def get_cardinality(contributions_types):
     return cardinality, std
 
 if __name__ == "__main__":
-    arr_contributions = load_from_disk("../arr_contributions")
+    arr_contributions = load_dataset("taln-ls2n/ARRContributions")
 
     splits = ['train', 'validation', 'test']
 

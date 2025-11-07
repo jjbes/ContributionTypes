@@ -1,6 +1,6 @@
 import json
 import random
-from datasets import load_from_disk
+from datasets import load_dataset
 from collections import Counter
 
 #Sample a minium of n labels per class
@@ -27,7 +27,7 @@ def sample_n_labels(data, n_labels=1):
     return samples
 
 if __name__ == "__main__":
-    arr_contributions = load_from_disk("arr_contributions")
+    arr_contributions = load_dataset("taln-ls2n/ARRContributions")
     test = arr_contributions['train']
 
     samples = sample_n_labels(test, 1)

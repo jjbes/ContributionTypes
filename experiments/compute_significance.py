@@ -3,7 +3,7 @@ from collections import defaultdict
 import json
 import math
 
-from datasets import load_from_disk
+from datasets import load_dataset
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.stats import wilcoxon
@@ -118,7 +118,7 @@ def main():
     format_preds.format("predictions_raw", "predictions")
 
     # Load dataset
-    dataset = load_from_disk(f"../arr_contributions")
+    dataset = load_dataset(f"taln-ls2n/ARRContributions")
     all_labels = [label for types in dataset['train']['contribution_types'] for label in types]
     typology = sorted(set(all_labels))
     test_samples = dataset["test"]
