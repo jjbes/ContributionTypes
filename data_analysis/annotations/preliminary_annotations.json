@@ -1,685 +1,685 @@
 {
   "2024.findings-naacl.104": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Model analysis and interpretability"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.778": {
-    "author": [
+    "Author": [
       "NLP engineering experiment"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Model analysis and interpretability"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2024.acl-long.844": {
-    "author": [
+    "Author": [
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "NLP engineering experiment",
       "Reproduction study"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.112": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Data analysis",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "NLP engineering experiment"
     ]
   },
   "2024.naacl-long.94": {
-    "author": [
+    "Author": [
       "Data resources",
       "Model analysis and interpretability"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "NLP engineering experiment"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Data analysis"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data resources",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.782": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.476": {
-    "author": [
+    "Author": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Approaches low compute settings-efficiency"
     ]
   },
   "2024.naacl-long.367": {
-    "author": [
+    "Author": [
       "NLP engineering experiment",
       "Position papers"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Approaches to low-resource settings"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.93": {
-    "author": [
+    "Author": [
       "Surveys"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Surveys"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Surveys"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Surveys"
     ]
   },
   "2024.findings-emnlp.704": {
-    "author": [
+    "Author": [
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Approaches low compute settings-efficiency"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.eacl-long.30": {
-    "author": [
+    "Author": [
       "Data analysis",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "Model analysis and interpretability"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Approaches to low-resource settings",
       "NLP engineering experiment"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Data resources"
     ]
   },
   "2024.findings-acl.484": {
-    "author": [
+    "Author": [
       "Data analysis",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Model analysis and interpretability"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data analysis",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.625": {
-    "author": [
+    "Author": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.findings-emnlp.417": {
-    "author": [
+    "Author": [
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.321": {
-    "author": [
+    "Author": [
       "Data resources",
       "Data analysis"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.123": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Data analysis",
       "Theory"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Approaches to low-resource settings",
       "Data resources",
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches to low-resource settings",
       "Data resources",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.832": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.12": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Data analysis",
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.195": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Approaches to low-resource settings",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.775": {
-    "author": [
+    "Author": [
       "Data resources",
       "Data analysis",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2024.acl-long.72": {
-    "author": [
+    "Author": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.findings-emnlp.910": {
-    "author": [
+    "Author": [
       "Data resources",
       "Data analysis",
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches to low-resource settings",
       "Data resources",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data resources",
       "NLP engineering experiment"
     ]
   },
   "2024.naacl-long.125": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data analysis",
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.748": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2024.findings-acl.652": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Data resources",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches to low-resource settings",
       "Data resources"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Approaches to low-resource settings",
       "Data resources",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-naacl.189": {
-    "author": [
+    "Author": [
       "Data resources"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data resources",
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Data resources",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "NLP engineering experiment"
     ]
   },
   "2024.eacl-long.181": {
-    "author": [
+    "Author": [
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2024.naacl-long.239": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Model analysis and interpretability"
     ]
   },
   "2024.naacl-long.117": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.findings-emnlp.36": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Data resources",
       "Data analysis"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches to low-resource settings",
       "Data resources",
       "Model analysis and interpretability"
     ]
   },
   "2024.naacl-short.64": {
-    "author": [
+    "Author": [
       "Approaches low compute settings-efficiency"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ]
   },
   "2025.findings-naacl.406": {
-    "author": [
+    "Author": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Approaches low compute settings-efficiency",
       "Theory"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.59": {
-    "author": [
+    "Author": [
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment",
       "Theory"
     ]
   },
   "2024.emnlp-main.663": {
-    "author": [
+    "Author": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Publicly available software and/or pre-trained models",
       "Theory"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models",
       "Theory"
     ]
   },
   "2024.acl-long.233": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability",
       "Theory"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models",
       "Theory"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2025.coling-main.660": {
-    "author": [
+    "Author": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models",
       "Theory"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.596": {
-    "author": [
+    "Author": [
       "Publicly available software and/or pre-trained models",
       "Position papers"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Reproduction study"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment",
@@ -687,22 +687,22 @@
     ]
   },
   "2024.findings-acl.428": {
-    "author": [
+    "Author": [
       "Data resources",
       "NLP engineering experiment",
       "Reproduction study"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "Model analysis and interpretability",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment",
@@ -710,526 +710,526 @@
     ]
   },
   "2024.findings-acl.445": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Reproduction study"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models",
       "Theory"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2024.findings-acl.456": {
-    "author": [
+    "Author": [
       "Surveys"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Data resources",
       "Surveys"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Approaches to low-resource settings",
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "Surveys"
     ]
   },
   "2024.findings-emnlp.843": {
-    "author": [
+    "Author": [
       "Position papers"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment",
       "Position papers",
       "Theory"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.naacl-short.48": {
-    "author": [
+    "Author": [
       "Data resources",
       "Data analysis",
       "Model analysis and interpretability",
       "Position papers",
       "Reproduction study"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data analysis"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Data analysis",
       "Reproduction study"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Data analysis",
       "Reproduction study"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "Data analysis"
     ]
   },
   "2024.acl-long.160": {
-    "author": [
+    "Author": [
       "Data resources",
       "Data analysis",
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Reproduction study"
     ],
-    "rater_28879": [
+    "Senior 3": [
       "Approaches low compute settings-efficiency"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.emnlp-main.585": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Data resources",
       "NLP engineering experiment",
       "Reproduction study"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.emnlp-main.678": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Reproduction study"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.61": {
-    "author": [
+    "Author": [
       "Data resources",
       "Surveys"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data resources",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "Model analysis and interpretability"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability"
     ]
   },
   "2024.emnlp-main.646": {
-    "author": [
+    "Author": [
       "Surveys"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Surveys"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Surveys"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Surveys"
     ]
   },
   "2024.emnlp-main.303": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Approaches to low-resource settings",
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.94": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Data resources",
       "Data analysis"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "Data resources",
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Data resources",
       "NLP engineering experiment"
     ]
   },
   "2024.findings-acl.278": {
-    "author": [
+    "Author": [
       "Data analysis",
       "Model analysis and interpretability",
       "Theory"
     ],
-    "rater_24328": [
+    "Senior 2": [
       "Model analysis and interpretability",
       "Theory"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability",
       "Theory"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Data analysis",
       "Model analysis and interpretability"
     ],
-    "rater_62471": [
+    "Senior 1": [
       "NLP engineering experiment",
       "Theory"
     ]
   },
   "2024.acl-long.645": {
-    "author": [
+    "Author": [
       "Data resources",
       "Data analysis",
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Data analysis",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.130": {
-    "author": [
+    "Author": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Model analysis and interpretability",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability"
     ]
   },
   "2024.emnlp-main.88": {
-    "author": [
+    "Author": [
       "NLP engineering experiment"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Data analysis",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.emnlp-main.436": {
-    "author": [
+    "Author": [
       "Data resources",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "NLP engineering experiment",
       "Position papers"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.emnlp-main.1182": {
-    "author": [
+    "Author": [
       "Data resources",
       "Data analysis",
       "NLP engineering experiment"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Data resources",
       "Model analysis and interpretability",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Data resources",
       "Model analysis and interpretability"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Data resources",
       "Model analysis and interpretability"
     ]
   },
   "2024.findings-emnlp.563": {
-    "author": [
+    "Author": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2024.findings-acl.683": {
-    "author": [
+    "Author": [
       "Data analysis",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Model analysis and interpretability"
     ]
   },
   "2024.acl-long.438": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Data resources",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "NLP engineering experiment"
     ]
   },
   "2024.findings-emnlp.659": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Approaches to low-resource settings",
       "Data resources",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Approaches to low-resource settings",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Approaches to low-resource settings",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2024.naacl-long.36": {
-    "author": [
+    "Author": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.264": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models",
       "Theory"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability",
       "Publicly available software and/or pre-trained models"
     ]
   },
   "2024.findings-emnlp.784": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Model analysis and interpretability"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Data analysis",
       "Model analysis and interpretability",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Data analysis",
       "Model analysis and interpretability"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability",
       "NLP engineering experiment"
     ]
   },
   "2024.acl-long.807": {
-    "author": [
+    "Author": [
       "Model analysis and interpretability",
       "Theory"
     ],
-    "rater_70661": [
+    "Postdoc": [
       "Model analysis and interpretability",
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Model analysis and interpretability",
       "Theory"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Data analysis",
       "Model analysis and interpretability",
       "Theory"
     ]
   },
   "2024.naacl-long.210": {
-    "author": [
+    "Author": [
       "NLP engineering experiment",
       "Theory"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "NLP engineering experiment",
       "Publicly available software and/or pre-trained models"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "NLP engineering experiment"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "NLP engineering experiment",
       "Theory"
     ]
   },
   "2024.findings-acl.264": {
-    "author": [
+    "Author": [
       "Approaches to low-resource settings",
       "Approaches low compute settings-efficiency",
       "Theory"
     ],
-    "rater_78138": [
+    "PhD 2": [
       "Approaches low compute settings-efficiency",
       "Data resources"
     ],
-    "rater_62953": [
+    "PhD 1": [
       "Approaches low compute settings-efficiency",
       "NLP engineering experiment"
     ],
-    "rater_17288": [
+    "PhD 3": [
       "Approaches low compute settings-efficiency",
       "Model analysis and interpretability"
     ]

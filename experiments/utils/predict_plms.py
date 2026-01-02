@@ -3,6 +3,7 @@ from functools import partial
 
 from datasets import load_dataset
 from sklearn.preprocessing import MultiLabelBinarizer
+from sklearn.metrics import f1_score
 import torch
 
 from transformers import (
@@ -43,6 +44,16 @@ def predict(trainer, test_dataset, mlb):
 
     return preds
 
+def compute_metrics(eval_pred):
+    logits, labels = eval_pred
+    probs = torch.sigmoid(torch.tensor(logits))
+    preds = (probs > 0.5).int()
+    labels = labels.astype(int)
+
+    f1_micro = f1_score(labels, preds, average="micro")
+    f1_macro = f1_score(labels, preds, average="macro")
+
+    return {"f1_micro": f1_micro, "f1_macro": f1_macro}
 
 def train(model_path, tokenized_datasets, mlb, seed=0, batch_size=0):
     set_seed(seed)
@@ -62,12 +73,16 @@ def train(model_path, tokenized_datasets, mlb, seed=0, batch_size=0):
             per_device_train_batch_size=batch_size,
             per_device_eval_batch_size=batch_size,
             num_train_epochs=20,
+            metric_for_best_model="f1_micro",
+            greater_is_better=True,
+            save_total_limit=1,
             weight_decay=0.01,
             load_best_model_at_end=True,
             seed=seed,
         ),
         train_dataset=tokenized_datasets['train'],
         eval_dataset=tokenized_datasets['validation'],
+        compute_metrics=compute_metrics,
         callbacks=[EarlyStoppingCallback(early_stopping_patience=5)]
     )
     trainer.train()

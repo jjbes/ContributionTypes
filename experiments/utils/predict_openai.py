@@ -56,7 +56,7 @@ def generate_predictions(messages, model_name, seed=0, max_retries=3, retry_dela
             time.sleep(retry_delay)
 
 
-def run_model_seed(dataset, model_name, file_name, instructions, typology, seed=0, k_shots=0):   
+def run_model_seed(dataset, model_name, file_name, instructions, typology, seed=0, k_shots=0, extra_content=False):   
     typologies = {
         "base_typology": ["name"],
         "D_typology": ["name", "description"],
@@ -88,8 +88,14 @@ def run_model_seed(dataset, model_name, file_name, instructions, typology, seed=
                 ])
 
             #Current document to process
+            document = sample["document"]
+            if extra_content:
+                article_content = json.loads(sample["article_content"])
+                intro = " ".join(list(article_content[0].values())[0])
+                document = f"{document}\n{intro}"
+
             messages.extend([
-                {"role": "user", "content": sample["document"]},
+                {"role": "user", "content": document},
                 {"role": "assistant", "content": "Here is the list of contribution types present in the scientific paper:"},
             ])
             pred = generate_predictions(messages, model_name, seed=seed)

@@ -15,6 +15,7 @@ def extract_metadata(data):
 
 
 def build_matrix_all_labels(data, raters, labels):
+        
     units = defaultdict(dict)
     for item, ratings in data.items():
         for rater, r_labels in ratings.items():
@@ -27,7 +28,6 @@ def build_matrix_all_labels(data, raters, labels):
     for rater in raters:
         row = [units[unit].get(rater, np.nan) for unit in units]
         matrix.append(row)
-
     return np.ma.masked_invalid(np.array(matrix))
 
 
@@ -44,9 +44,7 @@ def build_matrix_per_label(data, raters, items, label):
         matrix.append(row)
     return np.ma.masked_invalid(np.array(matrix))
 
-def compute_krippendorff(data, include_raters=None):
-    if include_raters:
-        data = filter_data_by_raters(data, include_raters)
+def compute_krippendorff(data):
     _, raters, labels = extract_metadata(data)
     matrix = build_matrix_all_labels(data, raters, labels)
     return krippendorff.alpha(reliability_data=matrix, level_of_measurement='nominal')
@@ -56,9 +54,8 @@ def filter_data_by_raters(data, include_raters=None):
     for item, ratings in data.items():
         if include_raters is not None:
             ratings = {r: v for r, v in ratings.items() if r in include_raters}
-
-        if ratings:
-            filtered_data[item] = ratings
+            sorted_ratings = dict(sorted(ratings.items()))
+            filtered_data[item] = sorted_ratings
 
     return filtered_data
 
@@ -102,8 +99,6 @@ def compute_krippendorff_alpha_per_label(data):
 def compute_rating_percentage_per_rater_label_df(data):
     raters = sorted({r for ratings in data.values() for r in ratings})
     labels = sorted({l for ratings in data.values() for ls in ratings.values() for l in ls})
-
-    print(raters, labels)
 
     counts = {rater: {label: 0 for label in labels} for rater in raters}
     item_counts = {rater: 0 for rater in raters}
@@ -161,7 +156,7 @@ def plot_and_save_heatmap_matrix(matrix, labels, filename):
                 xticklabels=labels, yticklabels=labels,
                 cbar_kws={'label': "Krippendorff's Alpha"}, linewidths=0.5, square=True)
     
-    plt.title("Pairwise Krippendorff's Alpha Agreement")
+    #plt.title("Pairwise Krippendorff's Alpha Agreement")
     plt.xticks(rotation=45)
     plt.yticks(rotation=0)
     plt.tight_layout()
@@ -205,13 +200,14 @@ def compute_author_mismatch_stats(data, labels_of_interest):
         total_count = 0
 
         for item, ratings in data.items():
-            author_labels = ratings["author"]
+            author_labels = ratings["Author"]
+
             if label_of_interest in author_labels:
                 other_raters = {
-                    rater: labels for rater, labels in ratings.items() if rater != "author"
+                    rater: labels for rater, labels in ratings.items() if rater != "Author"
                 }
 
-                if len(other_raters) >= 2:
+                if len(other_raters) >= 1:
                     total_count += 1
                     if not any(label_of_interest in labels for labels in other_raters.values()):
                         mismatched_count += 1
@@ -245,7 +241,7 @@ def plot_author_mismatch_bar_chart(stats, filename=""):
 
     plt.ylim(0, max(percentages) + 10)
     plt.ylabel("Mismatch Percentage (%)")
-    plt.title("Author-only Labels Not Found in Any Expert Annotations (≥2 Experts)")
+    #plt.title("% of Author Labels Not Found in Experts Annotations")
     plt.xticks(rotation=45, ha='right')
     plt.tight_layout()
     plt.savefig(filename)
@@ -262,13 +258,15 @@ def load_annotations(file_path):
 
 if __name__ == "__main__":
     annotations = load_annotations('annotations/annotations.json')
-    annotations_llm = load_annotations('annotations/annotations+llm.json')
+    preliminary_annotations = load_annotations('annotations/preliminary_annotations.json')
 
     #Alpha
     alpha = compute_krippendorff(annotations)
     print(f"Krippendorff's alpha: {alpha:.4f}")
 
     #Pairwise Alpha
+    matrix, raters = compute_pairwise_krippendorff_alpha(preliminary_annotations)
+    plot_and_save_heatmap_matrix(matrix, raters, "outputs/preliminary_pairwise_annotations.pdf")
     matrix, raters = compute_pairwise_krippendorff_alpha(annotations)
     plot_and_save_heatmap_matrix(matrix, raters, "outputs/pairwise_annotations.pdf")
 
@@ -287,24 +285,15 @@ if __name__ == "__main__":
     conference_alphas = compute_agreement_by_conference(annotations)
     print(conference_alphas)
 
-    #Alpha authors vs raters vs llms
-    print("\nComparing raters vs authors vs LLM")
-    print(f"Raters: {compute_krippendorff(annotations_llm, include_raters=["rater_62471", "rater_62953", "rater_70661", "rater_78138"]):.4f}")
-    print(f"Raters+Authors: {compute_krippendorff(annotations_llm, include_raters=["author", "rater_62471", "rater_62953", "rater_70661", "rater_78138"]):.4f}")
-    print(f"LLM+Raters (Base): {compute_krippendorff(annotations_llm, include_raters=["llm_base", "rater_62471", "rater_62953", "rater_70661", "rater_78138"]):.4f}")
-    print(f"LLM+Raters (DICE): {compute_krippendorff(annotations_llm, include_raters=["llm_dice", "rater_62471", "rater_62953", "rater_70661", "rater_78138"]):.4f}")
-    print(f"LLM+Authors (Base): {compute_krippendorff(annotations_llm, include_raters=["author", "llm_base"]):.4f}")
-    print(f"LLM+Authors (DICE): {compute_krippendorff(annotations_llm, include_raters=["author", "llm_dice"]):.4f}")
-
     #Label cardinality
     print("\nLabel cardinality")
-    print(compute_mean_annotation_cardinality_per_annotator(annotations_llm))
+    print(compute_mean_annotation_cardinality_per_annotator(annotations))
 
-    labels_to_check= [
+    stats = compute_author_mismatch_stats(annotations, [
         'Approaches to low-resource settings',
         'Approaches low compute settings-efficiency',
         'Data resources',
-        'Data analysis'
+        'Data analysis',
         'Model analysis and interpretability', 
         'NLP engineering experiment',
         "Publicly available software and/or pre-trained models",
@@ -312,6 +301,5 @@ if __name__ == "__main__":
         'Reproduction study',
         'Surveys',
         'Theory'
-        ]
-    stats = compute_author_mismatch_stats(annotations, labels_to_check)
+        ])
     plot_author_mismatch_bar_chart(stats, "outputs/mismatch_label.pdf")

@@ -56,7 +56,7 @@ def save_matrix(matrix, file_name="", path="outputs/", method="", cmap="Blues", 
     sns.heatmap(matrix, cmap=cmap, mask=mask, annot=True, fmt=".2f", linewidths=0.5)
     sns.set_context('paper', font_scale=1.5)
 
-    plt.title(method if method else "Matrix", weight='bold')
+    #plt.title(method if method else "Matrix", weight='bold')
     plt.xticks(np.arange(len(cols)) + 0.5, shortened_labels, rotation=45, ha='right')
     plt.yticks(np.arange(len(cols)) + 0.5, shortened_labels)
     plt.tight_layout()

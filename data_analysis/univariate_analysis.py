@@ -55,7 +55,7 @@ def plot_distribution(counters, splits, labels, output_path='', total_dataset_si
 
     plt.xticks(rotation=45, ha='right')
     plt.ylabel("Percentage of Total Dataset (%)")
-    plt.title("Distribution of Contribution Types by Dataset Split")
+    #plt.title("Distribution of Contribution Types by Dataset Split")
     plt.legend(title="Dataset Split")
     plt.tight_layout()
 
@@ -90,7 +90,7 @@ def plot_irpl(imbalance_ratio, labels, output_path=''):
         )
 
     plt.xlabel("IRperLabel")
-    plt.title("Label-wise imbalance ratio", weight='bold')
+    #plt.title("Label-wise imbalance ratio", weight='bold')
     plt.grid(axis='x', linestyle='--', alpha=0.7)
     plt.gca().invert_yaxis()  # Highest values on top
 
@@ -124,16 +124,6 @@ if __name__ == "__main__":
     # Cardinality + Density
     cardinality, std = get_cardinality(contributions_types)
     density = cardinality / len(unique_labels)
-
-    # IRpl + MeanIR
-    label_counts = Counter(contributions_types_flat)
-    max_freq = max(label_counts.values())
-    label_wise_imbalance_ratio = {label: round(max_freq / freq, 2) 
-                   for label, freq in label_counts.items()}
-    mean_ir = np.mean(list(label_wise_imbalance_ratio.values()))
-    plot_irpl(label_wise_imbalance_ratio, unique_labels, output_path='outputs/contribution_types_IRpl.pdf')
-
     print(f"Unique labels: {len(unique_labels)}")
     print(f"Cardinality: x̄ = {cardinality:.2f}; σ = {std:.2f}")
     print(f"Density: {density:.2f}")
-    print(f"MeanIR: {mean_ir:.2f}")

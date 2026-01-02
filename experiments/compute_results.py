@@ -34,39 +34,10 @@ def compute_scores(evaluated_preds, trues):
             strategy_scores["F1 (macro)"].append(f1_score(trues_b, preds_b, zero_division=0, average="macro"))
 
         models_scores[f"{model_name}"] = {
-            strategy: f"{np.mean(scores):.2f} ({np.std(scores):.2f})" for strategy, scores in strategy_scores.items()
+            strategy: f"{np.mean(scores):.2f} $_{{\\pm {np.std(scores):.2f}}}$" for strategy, scores in strategy_scores.items()
         }
 
-    return pd.DataFrame.from_dict(models_scores, orient="index")
-
-def compute_scores_annotated(evaluated_preds, trues, trues_annotated):
-
-    mlb = MultiLabelBinarizer().fit(trues) 
-    mlb_annotated = MultiLabelBinarizer().fit(trues_annotated) 
-
-    trues_b = mlb.transform(trues)
-    trues_annotated_b = mlb_annotated.transform(trues_annotated)
-
-    models_scores = {}
-
-    for model_name, seed_preds in evaluated_preds.items():
-
-        strategy_scores = defaultdict(list)
-        for preds in seed_preds.values():
-
-            preds_b = mlb.transform(preds)
-            preds_annotated_b = mlb_annotated.transform(preds)
-            
-            strategy_scores["F1 (micro)"].append(f1_score(trues_b, preds_b, zero_division=0, average="micro"))
-            strategy_scores["F1 (macro)"].append(f1_score(trues_b, preds_b, zero_division=0, average="macro"))
-            strategy_scores["F1 (micro) - Annot"].append(f1_score(trues_annotated_b, preds_annotated_b, zero_division=0, average="micro"))
-            strategy_scores["F1 (macro) - Annot"].append(f1_score(trues_annotated_b, preds_annotated_b, zero_division=0, average="macro"))
-
-        models_scores[f"{model_name}"] = {
-            strategy: f"{np.mean(scores):.2f} ({np.std(scores):.2f})" for strategy, scores in strategy_scores.items()
-        }
-
-    return pd.DataFrame.from_dict(models_scores, orient="index")
+    return pd.DataFrame.from_dict(models_scores, orient="index").to_latex()
 
 def compute_spider_data(evaluated_preds, trues):
     mlb = MultiLabelBinarizer().fit(trues) 
@@ -103,10 +74,7 @@ def plot_spider(model_scores, title, output_path=""):
 
     model_names = list(model_scores.keys())
 
-    if len(model_names) == 4:
-        colors = ['#f78e57', '#91b4f7', '#c9a1f7', '#6557f7']
-    else:
-        colors = sns.color_palette("colorblind", len(model_names))
+    colors = sns.color_palette("colorblind", len(model_names))
 
     for i, model_name in enumerate(model_names):
         values = list(model_scores[model_name].values())
@@ -115,7 +83,7 @@ def plot_spider(model_scores, title, output_path=""):
         ax.fill(angles, values, color=colors[i % len(colors)], alpha=0.2)
 
     ax.set_thetagrids(np.degrees(angles[:-1]), shortened_labels, fontsize=10)
-    ax.set_title(title, fontsize=16, fontweight='bold', y=1.08)
+    #ax.set_title(title, fontsize=16, fontweight='bold', y=1.08)
     ax.set_ylim(0, 1)
     ax.legend(loc='upper right', fontsize=10, bbox_to_anchor=(1.1, 1.1))
     plt.tight_layout()
@@ -158,32 +126,8 @@ def main():
     preds = load_models_predictions(folder="predictions")
 
     evaluated_preds = {
-        "Random": preds["baseline"]["random"],
-        "TF-IDF": preds["baseline"]["tf-idf"],
-        "Experts Consensus":{"seed_0":trues_annotated},
-
-        "BERT Base (Uncased)": preds["bert-base-uncased"]["base_typology"],
-        "RoBERTa Base": preds["roberta-base"]["base_typology"],
-        "SciBERT (SciVocab, Uncased)": preds["scibert_scivocab_uncased"]["base_typology"],
-        "SPECTER2 Base": preds["specter2_base"]["base_typology"],
-
-        "LLaMA 3.2 (3B Instruct) 0-Shot": preds["Llama-3.2-3B-Instruct_(0-shot)"]["DICE_typology"],
-        "LLaMA 3.2 (3B Instruct) 1-Shot": preds["Llama-3.2-3B-Instruct_(1-shot)"]["DICE_typology"],
-        "LLaMA 3.2 (3B Instruct) 3-Shots": preds["Llama-3.2-3B-Instruct_(3-shots)"]["DICE_typology"],
-
-        "Mistral 7B Instruct (v0.3) 0-Shot": preds["Mistral-7B-Instruct-v0.3_(0-shot)"]["DICE_typology"],
-        "Mistral 7B Instruct (v0.3) 1-Shot": preds["Mistral-7B-Instruct-v0.3_(1-shot)"]["DICE_typology"],
-        "Mistral 7B Instruct (v0.3) 3-Shots": preds["Mistral-7B-Instruct-v0.3_(3-shots)"]["DICE_typology"],
-
-        "GPT-4.1 (2025-04-14) 0-Shot": preds["gpt-4.1-2025-04-14_(0-shot)"]["DICE_typology"],
-        "GPT-4.1 (2025-04-14) 1-Shot": preds["gpt-4.1-2025-04-14_(1-shot)"]["DICE_typology"],
-        "GPT-4.1 (2025-04-14) 3-Shots": preds["gpt-4.1-2025-04-14_(3-shots)"]["DICE_typology"],
-    }
-    print(compute_scores(evaluated_preds, trues))
-
-    evaluated_preds = {
         "Authors":{"seed_0":trues},
-        "Experts Consensus":{"seed_0":trues_annotated},
+
         "Random": preds["baseline"]["random"],
         "TF-IDF": preds["baseline"]["tf-idf"],
 
@@ -192,67 +136,68 @@ def main():
         "SciBERT (SciVocab, Uncased)": preds["scibert_scivocab_uncased"]["base_typology"],
         "SPECTER2 Base": preds["specter2_base"]["base_typology"],
 
-        "LLaMA 3.2 (3B Instruct) 0-Shot": preds["Llama-3.2-3B-Instruct_(0-shot)"]["base_typology"],
-        "LLaMA 3.2 (3B Instruct) 0-Shot + Definition": preds["Llama-3.2-3B-Instruct_(0-shot)"]["D_typology"],
-        "LLaMA 3.2 (3B Instruct) 0-Shot + Implementation": preds["Llama-3.2-3B-Instruct_(0-shot)"]["DI_typology"],
-        "LLaMA 3.2 (3B Instruct) 0-Shot + Clarification": preds["Llama-3.2-3B-Instruct_(0-shot)"]["DIC_typology"],
-        "LLaMA 3.2 (3B Instruct) 0-Shot + Examples": preds["Llama-3.2-3B-Instruct_(0-shot)"]["DICE_typology"],
-        "LLaMA 3.2 (3B Instruct) 1-Shot": preds["Llama-3.2-3B-Instruct_(1-shot)"]["base_typology"],
-        "LLaMA 3.2 (3B Instruct) 1-Shot + Definition": preds["Llama-3.2-3B-Instruct_(1-shot)"]["D_typology"],
-        "LLaMA 3.2 (3B Instruct) 1-Shot + Implementation": preds["Llama-3.2-3B-Instruct_(1-shot)"]["DI_typology"],
-        "LLaMA 3.2 (3B Instruct) 1-Shot + Clarification": preds["Llama-3.2-3B-Instruct_(1-shot)"]["DIC_typology"],
-        "LLaMA 3.2 (3B Instruct) 1-Shot + Examples": preds["Llama-3.2-3B-Instruct_(1-shot)"]["DICE_typology"],
-        "LLaMA 3.2 (3B Instruct) 3-Shots": preds["Llama-3.2-3B-Instruct_(3-shots)"]["base_typology"],
-        "LLaMA 3.2 (3B Instruct) 3-Shots + Definition": preds["Llama-3.2-3B-Instruct_(3-shots)"]["D_typology"],
-        "LLaMA 3.2 (3B Instruct) 3-Shots + Implementation": preds["Llama-3.2-3B-Instruct_(3-shots)"]["DI_typology"],
-        "LLaMA 3.2 (3B Instruct) 3-Shots + Clarification": preds["Llama-3.2-3B-Instruct_(3-shots)"]["DIC_typology"],
-        "LLaMA 3.2 (3B Instruct) 3-Shots + Examples": preds["Llama-3.2-3B-Instruct_(3-shots)"]["DICE_typology"],
+        "LLaMA 3.2 (3B Instruct) 0-Shot (base)": preds["Llama-3.2-3B-Instruct 0S"]["base_typology"],
+        "LLaMA 3.2 (3B Instruct) 0-Shot (D)": preds["Llama-3.2-3B-Instruct 0S"]["D_typology"],
+        "LLaMA 3.2 (3B Instruct) 0-Shot (DI)": preds["Llama-3.2-3B-Instruct 0S"]["DI_typology"],
+        "LLaMA 3.2 (3B Instruct) 0-Shot (DIC)": preds["Llama-3.2-3B-Instruct 0S"]["DIC_typology"],
+        "LLaMA 3.2 (3B Instruct) 0-Shot (DICE)": preds["Llama-3.2-3B-Instruct 0S"]["DICE_typology"],
+        "LLaMA 3.2 (3B Instruct) 1-Shot (base)": preds["Llama-3.2-3B-Instruct 1S"]["base_typology"],
+        "LLaMA 3.2 (3B Instruct) 1-Shot (D)": preds["Llama-3.2-3B-Instruct 1S"]["D_typology"],
+        "LLaMA 3.2 (3B Instruct) 1-Shot (DI)": preds["Llama-3.2-3B-Instruct 1S"]["DI_typology"],
+        "LLaMA 3.2 (3B Instruct) 1-Shot (DIC)": preds["Llama-3.2-3B-Instruct 1S"]["DIC_typology"],
+        "LLaMA 3.2 (3B Instruct) 1-Shot (DICE)": preds["Llama-3.2-3B-Instruct 1S"]["DICE_typology"],
+        "LLaMA 3.2 (3B Instruct) 3-Shots (base)": preds["Llama-3.2-3B-Instruct 3S"]["base_typology"],
+        "LLaMA 3.2 (3B Instruct) 3-Shots (D)": preds["Llama-3.2-3B-Instruct 3S"]["D_typology"],
+        "LLaMA 3.2 (3B Instruct) 3-Shots (DI)": preds["Llama-3.2-3B-Instruct 3S"]["DI_typology"],
+        "LLaMA 3.2 (3B Instruct) 3-Shots (DIC)": preds["Llama-3.2-3B-Instruct 3S"]["DIC_typology"],
+        "LLaMA 3.2 (3B Instruct) 3-Shots (DICE)": preds["Llama-3.2-3B-Instruct 3S"]["DICE_typology"],
 
-        "Mistral 7B Instruct (v0.3) 0-Shot": preds["Mistral-7B-Instruct-v0.3_(0-shot)"]["base_typology"],
-        "Mistral 7B Instruct (v0.3) 0-Shot + Definition": preds["Mistral-7B-Instruct-v0.3_(0-shot)"]["D_typology"],
-        "Mistral 7B Instruct (v0.3) 0-Shot + Implementation": preds["Mistral-7B-Instruct-v0.3_(0-shot)"]["DI_typology"],
-        "Mistral 7B Instruct (v0.3) 0-Shot + Clarification": preds["Mistral-7B-Instruct-v0.3_(0-shot)"]["DIC_typology"],
-        "Mistral 7B Instruct (v0.3) 0-Shot + Examples": preds["Mistral-7B-Instruct-v0.3_(0-shot)"]["DICE_typology"],
-        "Mistral 7B Instruct (v0.3) 1-Shot": preds["Mistral-7B-Instruct-v0.3_(1-shot)"]["base_typology"],
-        "Mistral 7B Instruct (v0.3) 1-Shot + Definition": preds["Mistral-7B-Instruct-v0.3_(1-shot)"]["D_typology"],
-        "Mistral 7B Instruct (v0.3) 1-Shot + Implementation": preds["Mistral-7B-Instruct-v0.3_(1-shot)"]["DI_typology"],
-        "Mistral 7B Instruct (v0.3) 1-Shot + Clarification": preds["Mistral-7B-Instruct-v0.3_(1-shot)"]["DIC_typology"],
-        "Mistral 7B Instruct (v0.3) 1-Shot + Examples": preds["Mistral-7B-Instruct-v0.3_(1-shot)"]["DICE_typology"],
-        "Mistral 7B Instruct (v0.3) 3-Shots": preds["Mistral-7B-Instruct-v0.3_(3-shots)"]["base_typology"],
-        "Mistral 7B Instruct (v0.3) 3-Shots + Definition": preds["Mistral-7B-Instruct-v0.3_(3-shots)"]["D_typology"],
-        "Mistral 7B Instruct (v0.3) 3-Shots + Implementation": preds["Mistral-7B-Instruct-v0.3_(3-shots)"]["DI_typology"],
-        "Mistral 7B Instruct (v0.3) 3-Shots + Clarification": preds["Mistral-7B-Instruct-v0.3_(3-shots)"]["DIC_typology"],
-        "Mistral 7B Instruct (v0.3) 3-Shots + Examples": preds["Mistral-7B-Instruct-v0.3_(3-shots)"]["DICE_typology"],
+        "Mistral 7B Instruct (v0.3) 0-Shot (base)": preds["Mistral-7B-Instruct-v0.3 0S"]["base_typology"],
+        "Mistral 7B Instruct (v0.3) 0-Shot (D)": preds["Mistral-7B-Instruct-v0.3 0S"]["D_typology"],
+        "Mistral 7B Instruct (v0.3) 0-Shot (DI)": preds["Mistral-7B-Instruct-v0.3 0S"]["DI_typology"],
+        "Mistral 7B Instruct (v0.3) 0-Shot (DIC)": preds["Mistral-7B-Instruct-v0.3 0S"]["DIC_typology"],
+        "Mistral 7B Instruct (v0.3) 0-Shot (DICE)": preds["Mistral-7B-Instruct-v0.3 0S"]["DICE_typology"],
+        "Mistral 7B Instruct (v0.3) 1-Shot (base)": preds["Mistral-7B-Instruct-v0.3 1S"]["base_typology"],
+        "Mistral 7B Instruct (v0.3) 1-Shot (D)": preds["Mistral-7B-Instruct-v0.3 1S"]["D_typology"],
+        "Mistral 7B Instruct (v0.3) 1-Shot (DI)": preds["Mistral-7B-Instruct-v0.3 1S"]["DI_typology"],
+        "Mistral 7B Instruct (v0.3) 1-Shot (DIC)": preds["Mistral-7B-Instruct-v0.3 1S"]["DIC_typology"],
+        "Mistral 7B Instruct (v0.3) 1-Shot (DICE)": preds["Mistral-7B-Instruct-v0.3 1S"]["DICE_typology"],
+        "Mistral 7B Instruct (v0.3) 3-Shots (base)": preds["Mistral-7B-Instruct-v0.3 3S"]["base_typology"],
+        "Mistral 7B Instruct (v0.3) 3-Shots (D)": preds["Mistral-7B-Instruct-v0.3 3S"]["D_typology"],
+        "Mistral 7B Instruct (v0.3) 3-Shots (DI)": preds["Mistral-7B-Instruct-v0.3 3S"]["DI_typology"],
+        "Mistral 7B Instruct (v0.3) 3-Shots (DIC)": preds["Mistral-7B-Instruct-v0.3 3S"]["DIC_typology"],
+        "Mistral 7B Instruct (v0.3) 3-Shots (DICE)": preds["Mistral-7B-Instruct-v0.3 3S"]["DICE_typology"],
 
-        "GPT-4.1 (2025-04-14) 0-Shot": preds["gpt-4.1-2025-04-14_(0-shot)"]["base_typology"],
-        "GPT-4.1 (2025-04-14) 0-Shot + Definition": preds["gpt-4.1-2025-04-14_(0-shot)"]["D_typology"],
-        "GPT-4.1 (2025-04-14) 0-Shot + Implementation": preds["gpt-4.1-2025-04-14_(0-shot)"]["DI_typology"],
-        "GPT-4.1 (2025-04-14) 0-Shot + Clarification": preds["gpt-4.1-2025-04-14_(0-shot)"]["DIC_typology"],
-        "GPT-4.1 (2025-04-14) 0-Shot + Examples": preds["gpt-4.1-2025-04-14_(0-shot)"]["DICE_typology"],
+        "GPT-4.1 (2025-04-14) 0-Shot (base)": preds["gpt-4.1-2025-04-14 0S"]["base_typology"],
+        "GPT-4.1 (2025-04-14) 0-Shot (D)": preds["gpt-4.1-2025-04-14 0S"]["D_typology"],
+        "GPT-4.1 (2025-04-14) 0-Shot (DI)": preds["gpt-4.1-2025-04-14 0S"]["DI_typology"],
+        "GPT-4.1 (2025-04-14) 0-Shot (DIC)": preds["gpt-4.1-2025-04-14 0S"]["DIC_typology"],
+        "GPT-4.1 (2025-04-14) 0-Shot (DICE)": preds["gpt-4.1-2025-04-14 0S"]["DICE_typology"],
+        "GPT-4.1 (2025-04-14) 1-Shot (base)": preds["gpt-4.1-2025-04-14 1S"]["base_typology"],
+        "GPT-4.1 (2025-04-14) 1-Shot (D)": preds["gpt-4.1-2025-04-14 1S"]["D_typology"],
+        "GPT-4.1 (2025-04-14) 1-Shot (DI)": preds["gpt-4.1-2025-04-14 1S"]["DI_typology"],
+        "GPT-4.1 (2025-04-14) 1-Shot (DIC)": preds["gpt-4.1-2025-04-14 1S"]["DIC_typology"],
+        "GPT-4.1 (2025-04-14) 1-Shot (DICE)": preds["gpt-4.1-2025-04-14 1S"]["DICE_typology"],
+        "GPT-4.1 (2025-04-14) 3-Shots (base)": preds["gpt-4.1-2025-04-14 3S"]["base_typology"],
+        "GPT-4.1 (2025-04-14) 3-Shots (D)": preds["gpt-4.1-2025-04-14 3S"]["D_typology"],
+        "GPT-4.1 (2025-04-14) 3-Shots (DI)": preds["gpt-4.1-2025-04-14 3S"]["DI_typology"],
+        "GPT-4.1 (2025-04-14) 3-Shots (DIC)": preds["gpt-4.1-2025-04-14 3S"]["DIC_typology"],
+        "GPT-4.1 (2025-04-14) 3-Shots (DICE)": preds["gpt-4.1-2025-04-14 3S"]["DICE_typology"],
 
-        "GPT-4.1 (2025-04-14) 1-Shot": preds["gpt-4.1-2025-04-14_(1-shot)"]["base_typology"],
-        "GPT-4.1 (2025-04-14) 1-Shot + Definition": preds["gpt-4.1-2025-04-14_(1-shot)"]["D_typology"],
-        "GPT-4.1 (2025-04-14) 1-Shot + Implementation": preds["gpt-4.1-2025-04-14_(1-shot)"]["DI_typology"],
-        "GPT-4.1 (2025-04-14) 1-Shot + Clarification": preds["gpt-4.1-2025-04-14_(1-shot)"]["DIC_typology"],
-        "GPT-4.1 (2025-04-14) 1-Shot + Examples": preds["gpt-4.1-2025-04-14_(1-shot)"]["DICE_typology"],
-
-        "GPT-4.1 (2025-04-14) 3-Shots": preds["gpt-4.1-2025-04-14_(3-shots)"]["base_typology"],
-        "GPT-4.1 (2025-04-14) 3-Shots + Definition": preds["gpt-4.1-2025-04-14_(3-shots)"]["D_typology"],
-        "GPT-4.1 (2025-04-14) 3-Shots + Implementation": preds["gpt-4.1-2025-04-14_(3-shots)"]["DI_typology"],
-        "GPT-4.1 (2025-04-14) 3-Shots + Clarification": preds["gpt-4.1-2025-04-14_(3-shots)"]["DIC_typology"],
-        "GPT-4.1 (2025-04-14) 3-Shots + Examples": preds["gpt-4.1-2025-04-14_(3-shots)"]["DICE_typology"],
+        "GPT-4.1 (2025-04-14) 3-Shots + intro (base)": preds["gpt-4.1-2025-04-14 3S intro"]["base_typology"],
+        "GPT-4.1 (2025-04-14) 3-Shots + intro (DICE)": preds["gpt-4.1-2025-04-14 3S intro"]["DICE_typology"],
     }
-
-    print(compute_scores_annotated(evaluated_preds, trues, trues_annotated))
+    print(compute_scores(evaluated_preds, trues_annotated))
 
     preds_groups = {
-        "Consensus": {"seed_0":trues_annotated},
+        "Authors": {"seed_0":trues},
         "TF-IDF": preds["baseline"]["tf-idf"],
         "SciBERT": preds["scibert_scivocab_uncased"]["base_typology"],
-        "GPT-4.1": preds["gpt-4.1-2025-04-14_(0-shot)"]["DICE_typology"],
+        "Mistral-7B-Instruct-v0.3 (3-Shots) & DIC ": preds["Mistral-7B-Instruct-v0.3 3S"]["DIC_typology"],
+        "Llama-3.2-3B-Instruct (1-Shot) & DI": preds["Llama-3.2-3B-Instruct 1S"]["DI_typology"],
+        "GPT-4.1 (1-Shot) & D": preds["gpt-4.1-2025-04-14 1S"]["D_typology"],
     }
     preds = compute_spider_data(preds_groups, trues)
-    plot_spider(compute_spider_data(preds_groups, trues), "F1 Performance per Label", output_path="outputs/per_labels_f1.pdf")
     plot_spider(compute_spider_data(preds_groups, trues_annotated), "F1 Performance per Label", output_path="outputs/per_labels_f1_consensus.pdf")
 
 if __name__ == '__main__':
