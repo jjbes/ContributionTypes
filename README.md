@@ -1,7 +1,7 @@
 # Install requirements
 ```
-conda env create --file=environment.yml
-conda activate ContributionTypes
+uv sync
+source .venv/bin/activate
 ```
 
 # How to reproduce this dataset
