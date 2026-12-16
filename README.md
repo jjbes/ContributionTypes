@@ -1,6 +1,10 @@
 This repository contains the code and resources accompanying the paper:  
 **Towards Reliable Paper Contributions Annotation in the ACL Rolling Review** 
 
+Dataset and model are available on HuggingFace:   
+https://huggingface.co/datasets/taln-ls2n/ARRContributions  
+https://huggingface.co/taln-ls2n/ContriBERT-ACL
+
 ```
 @inproceedings{aubert-beduchaud-etal-2026-towards,
     title = "Towards Reliable Paper Contributions Annotation in the {ACL} Rolling Review",
